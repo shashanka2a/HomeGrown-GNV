@@ -1,0 +1,3 @@
+module.exports=[68147,a=>{"use strict";a.s(["default",()=>d,"metadata",()=>c]);var b=a.i(12888);let c={title:"Homegrown Podcast GNV",description:"Authentic conversations from Gainesville: local stories, local voices.",openGraph:{title:"Homegrown Podcast GNV",description:"Authentic conversations from Gainesville: local stories, local voices.",type:"website"},twitter:{card:"summary_large_image",title:"Homegrown Podcast GNV",description:"Authentic conversations from Gainesville: local stories, local voices."}};function d({children:a}){return(0,b.jsx)("html",{lang:"en",children:(0,b.jsx)("body",{children:a})})}}];
+
+//# sourceMappingURL=Downloads_HomeGrown%20GNV_src_app_layout_tsx_be8e14ac._.js.map
