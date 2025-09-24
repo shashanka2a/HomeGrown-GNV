@@ -2,13 +2,13 @@
   "pages": {
     "/_app": [
       "static/chunks/9646471db02cfa38.js",
-      "static/chunks/eb2ef0703c6d30d4.js",
-      "static/chunks/turbopack-71ea18872fc7acc9.js"
+      "static/chunks/b9c1ccb13400b701.js",
+      "static/chunks/turbopack-2a0d3808e77ad3cd.js"
     ],
     "/_error": [
       "static/chunks/750681689e93aa4f.js",
-      "static/chunks/eb2ef0703c6d30d4.js",
-      "static/chunks/turbopack-013786740eff4862.js"
+      "static/chunks/b9c1ccb13400b701.js",
+      "static/chunks/turbopack-41c4d389a1c4ecfc.js"
     ]
   },
   "devFiles": [],
@@ -17,8 +17,8 @@
     "static/chunks/a6dad97d9634a72d.js"
   ],
   "lowPriorityFiles": [
-    "static/x2p11KoIij_St9-Leoe4o/_ssgManifest.js",
-    "static/x2p11KoIij_St9-Leoe4o/_buildManifest.js"
+    "static/NdhWfSRGgtbR5f1TQrXen/_ssgManifest.js",
+    "static/NdhWfSRGgtbR5f1TQrXen/_buildManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/8afc93348fea49a7.js",
