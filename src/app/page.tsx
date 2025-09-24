@@ -6,12 +6,14 @@ import { Footer } from "@/components/footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-background">
-      <HeroSection />
-      <AboutSection />
-      <EpisodesSection />
-      <SubscribeSection />
-      <Footer />
-    </div>
+    <main className="bg-neutral-950 text-white">
+      <div className="max-w-4xl mx-auto px-6 py-12 prose prose-invert">
+        <HeroSection />
+        <AboutSection />
+        <EpisodesSection />
+        <SubscribeSection />
+        <Footer />
+      </div>
+    </main>
   );
 }
