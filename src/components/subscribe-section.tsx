@@ -7,8 +7,8 @@ import { ImageWithFallback } from "./figma/ImageWithFallback";
 
 export function SubscribeSection() {
   return (
-    <section className="py-20 px-6">
-      <div className="max-w-6xl mx-auto">
+    <section className="bg-neutral-950 text-white">
+      <div className="max-w-4xl mx-auto px-6 py-12 prose prose-invert">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Left side - Subscribe */}
           <div>

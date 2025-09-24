@@ -5,8 +5,8 @@ import { ImageWithFallback } from "./figma/ImageWithFallback";
 
 export function AboutSection() {
   return (
-    <section className="py-20 px-6">
-      <div className="max-w-6xl mx-auto">
+    <section className="bg-neutral-950 text-white">
+      <div className="max-w-4xl mx-auto px-6 py-12 prose prose-invert">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl mb-4 text-foreground">
             Grown from the heart of <span className="text-primary">Gainesville</span>
