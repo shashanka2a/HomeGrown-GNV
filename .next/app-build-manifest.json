@@ -2,7 +2,7 @@
   "pages": {
     "/_not-found/page": [
       "static/chunks/41e4a160d4d2a41f.js",
-      "static/chunks/e2cbd7c960a494d0.css",
+      "static/chunks/9bb6c0b47b3e20ca.css",
       "static/chunks/8afc93348fea49a7.js",
       "static/chunks/ba4a496dbb333137.js",
       "static/chunks/33660c689b368011.js",
@@ -10,8 +10,8 @@
     ],
     "/page": [
       "static/chunks/41e4a160d4d2a41f.js",
-      "static/chunks/e2cbd7c960a494d0.css",
-      "static/chunks/b407d3ccf77c9862.js",
+      "static/chunks/9bb6c0b47b3e20ca.css",
+      "static/chunks/0b0c58bf2668aa45.js",
       "static/chunks/8afc93348fea49a7.js",
       "static/chunks/ba4a496dbb333137.js",
       "static/chunks/33660c689b368011.js",

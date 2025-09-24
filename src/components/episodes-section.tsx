@@ -45,7 +45,7 @@ export function EpisodesSection() {
 
   return (
     <section className="bg-neutral-950 text-white">
-      <div className="max-w-4xl mx-auto px-6 py-12 prose prose-invert">
+      <div className="max-w-6xl lg:max-w-7xl mx-auto px-6 lg:px-8 xl:px-12 py-16 lg:py-24">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl mb-4 text-foreground">
             Recent <span className="text-primary">Episodes</span>
